@@ -14605,6 +14605,26 @@
         "Kristine Eide": 7,
         "Valentina Martinez-Eide": 8
       }
+    },
+    "https://stiga.trefik.cz/ithf/ranking/tournament.aspx?id=36592": {
+      "season": "2026/2027",
+      "name": "Bergensliga Autumn 2026 #15",
+      "date": "2026-12-01",
+      "url": "https://stiga.trefik.cz/ithf/ranking/tournament.aspx?id=36592",
+      "participants": 9,
+      "winner": "Arne Johannes Holmin",
+      "winner_points": 100,
+      "results": {
+        "Arne Johannes Holmin": 1,
+        "Daniel Nygard": 2,
+        "Eivind Muri Pettersen": 3,
+        "Trond Ove Gangsoy": 4,
+        "Hakon Hugdahl Larsen": 5,
+        "Kanutte Holmin Brunvoll": 6,
+        "Oline Holmin Brunvoll": 7,
+        "Isla Tufteland": 8,
+        "Laura Revheim": 9
+      }
     }
   }
 }
